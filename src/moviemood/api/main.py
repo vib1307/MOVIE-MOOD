@@ -19,7 +19,6 @@ from moviemood.ui.gradio_app import CSS, HEAD, THEME, build_ui
 
 log = logging.getLogger(__name__)
 
-
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Required data: fail fast at startup instead of on the first request.
